@@ -64,6 +64,6 @@ public class PlayerController : MonoBehaviour
         Debug.Log("깃발도착");
 
         //게임오버가 되는 ClearScene으로 전환
-        SceneManager.LoadScene("GameSence");
+        SceneManager.LoadScene("ClearScene");
     }
 }

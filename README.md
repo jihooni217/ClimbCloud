@@ -29,7 +29,7 @@
 | [`CameraController.cs`](Assets/Scripts/CameraController.cs) | 카메라가 고양이 높이를 따라 위로 올라감 (가로 위치는 고정) |
 | [`ClearDirector.cs`](Assets/Scripts/ClearDirector.cs) | 클리어 화면에서 화면을 누르면 게임을 다시 시작함 |
 
-장면은 게임 화면 `GameSence`와 클리어 화면 `ClearScene`, 두 개입니다. 게임 → 깃발 → 클리어 화면 → 누르면 다시 게임으로 돕니다.
+장면은 게임 화면 `GameSence`와 클리어 화면 `ClearScene`, 두 개입니다. 게임 → 깃발 → 클리어 화면 → 누르면 다시 게임으로 돌아갑니다.
 
 ## 실행
 

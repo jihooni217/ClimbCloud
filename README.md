@@ -26,7 +26,7 @@
 | 스크립트 | 하는 일 |
 |---|---|
 | [`PlayerController.cs`](Assets/Scripts/PlayerController.cs) | `Rigidbody2D`에 힘을 줘서 걷고 점프함. 최고 걷기 속도를 제한하고, 가는 방향에 맞춰 그림을 좌우로 뒤집고, 걷는 속도에 맞춰 걷기 애니메이션 빠르기(`Animator.speed`)를 바꿈. 깃발에 닿으면(`OnTriggerEnter2D`) 클리어 화면으로 넘어감 |
-| [`CameraController.cs`](Assets/Scripts/CameraController.cs) | 카메라가 고양이 높이를 따라 위로 올라감 (가로 위치는 고정) |
+| [`CameraController.cs`](Assets/Scripts/CameraController.cs) | 카메라가 고양이 높이를 따라 위아래로 움직임 (가로 위치는 고정) |
 | [`ClearDirector.cs`](Assets/Scripts/ClearDirector.cs) | 클리어 화면에서 화면을 누르면 게임을 다시 시작함 |
 
 장면은 게임 화면 `GameSence`와 클리어 화면 `ClearScene`, 두 개입니다. 게임 → 깃발 → 클리어 화면 → 누르면 다시 게임으로 돌아갑니다.
